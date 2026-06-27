@@ -1,0 +1,15 @@
+Saber usar la terminal es importante porque ayuda a tener el control, automatizar y movernos más rapido entre carpetas
+
+y archivos. También permite tener un proyecto organizado y ordenado, lo que facilita las cosas.
+
+En la vida real, cuando somos más organizados, nos evitamos confusiones, asimismo nos podría servir
+
+en el medio digital. Además, con la terminal podemos hacer tareas mas rapido usando comandos.
+
+Aprender a usarla también a entender mejor cómo funciona el sistema y
+
+facilita resolver algunos problemas. 
+
+Por eso es una herramienta muy útil para cualquier persona que desea aprender sobre
+
+programación.
